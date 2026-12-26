@@ -1,0 +1,262 @@
+[
+ {
+  "name": "Coca-Cola Zero Sugar 10 x 0,33L, 3,3 l",
+  "cat": "Brus",
+  "price": 87.9,
+  "old": 95.9,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/8177d44c-8e1a-424b-a693-52611959960f.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xcd95eee68a70d7951d78a6b4fa71667e3fffbabe",
+  "flyer": "https://oda.com/no/products/23592-coca-cola-coca-cola-zero-sugar-10-x-033l/"
+ },
+ {
+  "name": "Fanta Orange 1,5 l",
+  "cat": "Brus",
+  "price": 36.5,
+  "old": 41.5,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/abf58ebb-e83e-42d4-bca4-93d1743c08b0.jpg?fit=bounds&format=auto&optimize=medium&width=585&s=0x600a069bdbce65040c5fdad389fa839dcc93b2bc",
+  "flyer": "https://oda.com/no/products/514-fanta-fanta-orange/"
+ },
+ {
+  "name": "Chicken Tikka Masala",
+  "cat": "Ferdigretter",
+  "price": 29.0,
+  "old": 39.0,
+  "unit": "stk",
+  "store": "Havaristen",
+  "img": "https://havaristen-i05.mycdn.no/mysimgprod/havaristen_mystore_no/images/SQUYd_Asiatique_Chicken_Tikka_Masala_1.jpg/w599h600.jpg",
+  "flyer": "https://shop.havaristen.no/products/chicken-tikka-masala"
+ },
+ {
+  "name": "Kjøttkaker Med ertestuing og poteter, 605 g",
+  "cat": "Ferdigretter",
+  "price": 64.9,
+  "old": 69.9,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/9a8a1185-f35b-4e12-adff-3514ea5fdeb7.jpg?fit=bounds&format=auto&optimize=medium&width=744&s=0x26e0591083ccc89f2d3993775447e5aa25aec800",
+  "flyer": "https://oda.com/no/products/26870-fjordland-kjottkaker-med-ertestuing-og-poteter/"
+ },
+ {
+  "name": "Nidar Favoritter Smash 200g",
+  "cat": "Godteri",
+  "price": 29.9,
+  "old": 44.9,
+  "unit": "stk",
+  "store": "Holdbart",
+  "img": "https://www.holdbart.no/images/thumbs/0008564_nidar-favoritter-smash-200g_550.png",
+  "flyer": "https://www.holdbart.no/nidar-favoritter-smash-200g"
+ },
+ {
+  "name": "Nidar Favoritter Smash! 200g",
+  "cat": "Godteri",
+  "price": 49.9,
+  "old": 59.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/7037710023008/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/snacks-godteri/sjokolade/nidar-favoritter-7037710023008"
+ },
+ {
+  "name": "Nidar Favoritter Smash! 200g",
+  "cat": "Godteri",
+  "price": 49.9,
+  "old": 59.9,
+  "unit": "stk",
+  "store": "SPAR",
+  "img": "https://bilder.ngdata.no/7037710023008/kmh/large.jpg",
+  "flyer": "https://spar.no/nettbutikk/varer/snacks-og-godteri/sjokolade/nidar-favoritter-7037710023008"
+ },
+ {
+  "name": "Smash! 200g Nidar",
+  "cat": "Godteri",
+  "price": 54.9,
+  "old": 59.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7037710021998/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/snacks-godteri/sjokolade/smash-7037710021998"
+ },
+ {
+  "name": "BROKKOLIBLANDING 500 g First Price",
+  "cat": "Grønnsaker",
+  "price": 26.9,
+  "old": 28.9,
+  "unit": "stk",
+  "store": "Bunnpris",
+  "img": "https://nettbutikk.bunnpris.no/itemImages/7035620020278_0_f.png",
+  "flyer": "https://nettbutikk.bunnpris.no/itemdetail.aspx?itemno=7035620020278&itemgrpno=&grpnm=&deptno="
+ },
+ {
+  "name": "Brokkoli 400g",
+  "cat": "Grønnsaker",
+  "price": 29.9,
+  "old": 32.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/4349/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/frukt-gront/gronnsaker/kal/brokkoli/brokkoli-4349"
+ },
+ {
+  "name": "Brokkoli Spania/ Nederland, 1 stk",
+  "cat": "Grønnsaker",
+  "price": 30.5,
+  "old": 33.5,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/51ba9712-b80c-4606-8c66-01d7ef04f96b.jpg?fit=bounds&format=auto&optimize=medium&width=626&s=0x295ebe138250a95f8008363b63da109834c52421",
+  "flyer": "https://oda.com/no/products/9380-brokkoli-spania-nederland/"
+ },
+ {
+  "name": "Morenepoteter Røde 650g Bjertnæs&hoel",
+  "cat": "Grønnsaker",
+  "price": 29.9,
+  "old": 34.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/7090037180120/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/frukt-gront/poteter/morenepoteter-7090037180120"
+ },
+ {
+  "name": "Paprika Grønn",
+  "cat": "Grønnsaker",
+  "price": 23.8,
+  "old": 25.8,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/4065/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/frukt-gront/gronnsaker/paprika/paprika-4065"
+ },
+ {
+  "name": "MARSIPANPØLSER 5stk 110g nidar",
+  "cat": "Kjøtt",
+  "price": 39.9,
+  "old": 49.9,
+  "unit": "stk",
+  "store": "Bunnpris",
+  "img": "https://nettbutikk.bunnpris.no/itemImages/7037710041675_0_f.png",
+  "flyer": "https://nettbutikk.bunnpris.no/itemdetail.aspx?itemno=7037710041675&itemgrpno=&grpnm=&deptno="
+ },
+ {
+  "name": "Marsipanpølser 5 stk, 110 g",
+  "cat": "Kjøtt",
+  "price": 20.0,
+  "old": 30.5,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/b719a4bb-0032-45e8-be6e-085b014b8ef3.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x203520e79bd94903e170a1e37e695b66e683d624",
+  "flyer": "https://oda.com/no/products/9563-nidar-marsipanpolser-5-stk/"
+ },
+ {
+  "name": "Marsipanpølser 5stk 110g Nidar",
+  "cat": "Kjøtt",
+  "price": 39.9,
+  "old": 49.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7037710041675/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/snacks-godteri/sjokolade/marsipanpolser-7037710041675"
+ },
+ {
+  "name": "Marsipanpølser 5stk 110g Nidar",
+  "cat": "Kjøtt",
+  "price": 44.9,
+  "old": 48.9,
+  "unit": "stk",
+  "store": "SPAR",
+  "img": "https://bilder.ngdata.no/7037710041675/kmh/large.jpg",
+  "flyer": "https://spar.no/nettbutikk/varer/snacks-og-godteri/sjokolade/marsipanpolser-7037710041675"
+ },
+ {
+  "name": "Marsipanpølser 5stk 110g Nidar",
+  "cat": "Kjøtt",
+  "price": 44.9,
+  "old": 48.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/7037710041675/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/snacks-godteri/sjokolade/marsipanpolser-7037710041675"
+ },
+ {
+  "name": "Ristorante Pizza Bolognese 375g Dr. Oetker",
+  "cat": "Pizza",
+  "price": 46.83,
+  "old": 66.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/4001724039235/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724039235"
+ },
+ {
+  "name": "Ristorante Pizza Gl.fri Mozzarella 370g Dr.oetker",
+  "cat": "Pizza",
+  "price": 50.33,
+  "old": 71.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/4001724022398/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724022398"
+ },
+ {
+  "name": "Ristorante Pizza Gl.fri Salame 315g Dr.oetker",
+  "cat": "Pizza",
+  "price": 54.53,
+  "old": 77.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/4001724022473/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724022473"
+ },
+ {
+  "name": "Ristorante Pizza Mozzarella 355g Dr. Oetker",
+  "cat": "Pizza",
+  "price": 47.53,
+  "old": 67.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/4001724039112/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724039112"
+ },
+ {
+  "name": "Ristorante Pizza Pollo 355g Dr. Oetker",
+  "cat": "Pizza",
+  "price": 45.43,
+  "old": 64.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/4001724039174/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724039174"
+ },
+ {
+  "name": "Ristorante Pizza Salame Mozz Pesto 360g Dr. Oetker",
+  "cat": "Pizza",
+  "price": 46.83,
+  "old": 66.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/4001724039297/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724039297"
+ },
+ {
+  "name": "Ristorante Pizza Speciale 345g Dr. Oetker",
+  "cat": "Pizza",
+  "price": 48.93,
+  "old": 69.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/4001724039051/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724039051"
+ },
+ {
+  "name": "Ristorante Pizza Spinaci 390g Dr. Oetker",
+  "cat": "Pizza",
+  "price": 45.43,
+  "old": 64.9,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/4001724039020/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724039020"
+ }
+]
