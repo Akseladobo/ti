@@ -1,0 +1,145 @@
+[
+ {
+  "name": "Revet økonomipakke 370 g Synnøve",
+  "cat": "Meieri",
+  "price": 29,
+  "old": 0,
+  "unit": "pk",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Coca-Cola Sleek original og zero 20 x 0,33 l (20 for 119, + pant)",
+  "cat": "Brus",
+  "price": 119,
+  "old": 0,
+  "unit": "pk",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Kylling vingeklubber grillet 700 g Prior",
+  "cat": "Kjøtt",
+  "price": 39,
+  "old": 0,
+  "unit": "pk",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Kjøttdeig av storfe 400 g Billig middag",
+  "cat": "Kjøtt",
+  "price": 60,
+  "old": 0,
+  "unit": "pk",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Røde og grønne druer 500 g Cevita",
+  "cat": "Frukt",
+  "price": 30,
+  "old": 0,
+  "unit": "pk",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Smågodt",
+  "cat": "Godteri",
+  "price": 9.9,
+  "old": 0,
+  "unit": "hg",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Kalkun hel Prior",
+  "cat": "Kjøtt",
+  "price": 69,
+  "old": 0,
+  "unit": "kg",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Gilde pinnekjøtt av lam, røkt og naturell kappet",
+  "cat": "Kjøtt",
+  "price": 279,
+  "old": 0,
+  "unit": "kg",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Gilde tynnribbe av svin",
+  "cat": "Kjøtt",
+  "price": 89,
+  "old": 0,
+  "unit": "kg",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Gilde familieribbe av svin",
+  "cat": "Kjøtt",
+  "price": 79,
+  "old": 0,
+  "unit": "kg",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "First Price tynnribbe av svin",
+  "cat": "Kjøtt",
+  "price": 69,
+  "old": 0,
+  "unit": "kg",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "First Price familieribbe av svin",
+  "cat": "Kjøtt",
+  "price": 59,
+  "old": 0,
+  "unit": "kg",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ },
+ {
+  "name": "Risgrøt 970 g Fjordland",
+  "cat": "Ferdigretter",
+  "price": 29,
+  "old": 0,
+  "unit": "pk",
+  "store": "Bunnpris",
+  "flyer": "https://etilbudsavis.no/Bunnpris?publication=jnHN98_J",
+  "avis": 1,
+  "until": "27. des"
+ }
+]
