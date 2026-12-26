@@ -1,0 +1,11 @@
+OPPSETT (GitHub Pages, gratis)
+1. Lag et nytt repo på github.com og last opp alle filene i denne mappen (inkludert .github).
+2. Repo > Settings > Secrets and variables > Actions > New repository secret:
+   navn KASSALAPP_API_KEY, verdi = nøkkelen din. Ikke legg nøkkelen i noen fil.
+3. Repo > Settings > Pages: velg "Deploy from a branch", branch main, mappe /root.
+4. Repo > Actions > "Oppdater tilbud" > Run workflow. Etter et minutt finnes tilbud.json.
+5. Åpne siden din (https://<bruker>.github.io/<repo>/). Den leser tilbud.json automatisk
+   og oppdateres hver mandag.
+
+TEST LOKALT
+   KASSALAPP_API_KEY=din_nokkel python3 hent_tilbud.py
