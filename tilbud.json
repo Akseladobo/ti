@@ -20,6 +20,36 @@
   "flyer": "https://oda.com/no/products/514-fanta-fanta-orange/"
  },
  {
+  "name": "Brødr Ringstad Pinnekjøtt Av Lam Urøkt, ca. 1,5 kg",
+  "cat": "Brød",
+  "price": 549.9,
+  "old": 579.9,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/89f923dc-ba88-4852-96d3-2bb13dfa8c3d.jpg?fit=bounds&format=auto&optimize=medium&width=998&s=0xe74430d78783457b25000e0760cffbc782baf42c",
+  "flyer": "https://oda.com/no/products/32143-brodr-ringstad-brodr-ringstad-pinnekjott-av-lam-ur/"
+ },
+ {
+  "name": "Husman Knekkebrød 520g Wasa",
+  "cat": "Brød",
+  "price": 29.9,
+  "old": 32.5,
+  "unit": "stk",
+  "store": "Meny",
+  "img": "https://bilder.ngdata.no/7300400118408/meny/large.jpg",
+  "flyer": "https://meny.no/Varer/bakeri/knekkebrod/husman-knekkebrod-7300400118408"
+ },
+ {
+  "name": "Kornbrød m/lynghonning 680g Jacobs",
+  "cat": "Brød",
+  "price": 39.9,
+  "old": 54.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7035620048432/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/bakerivarer/brod/kornbrod-7035620048432"
+ },
+ {
   "name": "Chicken Tikka Masala",
   "cat": "Ferdigretter",
   "price": 29.0,
@@ -38,6 +68,96 @@
   "store": "Oda",
   "img": "https://images.oda.com/local_products/9a8a1185-f35b-4e12-adff-3514ea5fdeb7.jpg?fit=bounds&format=auto&optimize=medium&width=744&s=0x26e0591083ccc89f2d3993775447e5aa25aec800",
   "flyer": "https://oda.com/no/products/26870-fjordland-kjottkaker-med-ertestuing-og-poteter/"
+ },
+ {
+  "name": "Laks Røkt skivet 200g First Price",
+  "cat": "Fisk",
+  "price": 41.4,
+  "old": 54.4,
+  "unit": "stk",
+  "store": "SPAR",
+  "img": "https://bilder.ngdata.no/7035620038761/kmh/large.jpg",
+  "flyer": "https://spar.no/nettbutikk/varer/fisk-og-skalldyr/fisk/laks/laks-rokt/laks-rokt-7035620038761"
+ },
+ {
+  "name": "Laksefilet Naturell 4x125g First Price",
+  "cat": "Fisk",
+  "price": 92.9,
+  "old": 99.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7035620087509/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/fisk-skalldyr/fisk/laks/laks-naturell/laksefilet-7035620087509"
+ },
+ {
+  "name": "Lofotburger 86% Torsk&sei 4x125g Lofoten",
+  "cat": "Fisk",
+  "price": 129.0,
+  "old": 139.0,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7023530140162/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/middag/fiskeretter/fiskekaker/lofotburger-7023530140162"
+ },
+ {
+  "name": "Reker i lake 400 g",
+  "cat": "Fisk",
+  "price": 83.4,
+  "old": 88.9,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/3beefe98-5ea6-448e-9716-7d3618a0989b.jpg?fit=bounds&format=auto&optimize=medium&width=896&s=0x197ea44e0d0db5ec51810dfe7d095bea453e3ae0",
+  "flyer": "https://oda.com/no/products/4957-prima-reker-i-lake/"
+ },
+ {
+  "name": "Saus til Laks Mild 39g Toro",
+  "cat": "Fisk",
+  "price": 20.93,
+  "old": 29.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7037610231299/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/middagstilbehor/sauser/fiskesaus/saus-til-laks-7037610231299"
+ },
+ {
+  "name": "Torskefilet 400 g",
+  "cat": "Fisk",
+  "price": 57.9,
+  "old": 62.9,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/6d1cb46f-5217-422a-81a7-0c5d5ce4fd9a.jpg?fit=bounds&format=auto&optimize=medium&width=560&s=0x0d4c2febaac42f1dd520baa7e749105f91f47bdd",
+  "flyer": "https://oda.com/no/products/30843-prima-lavpris-torskefilet/"
+ },
+ {
+  "name": "Frossen Hel Kalkun Maks 2 til nedsatt pris, ca. 5,4 kg",
+  "cat": "Frysevarer",
+  "price": 588.6,
+  "old": 756.5,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/a1f486bc-6024-44c2-a03f-bb1ceca29234.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0xf50b24c8f4f03a7a20671f53785d1eaa36824971",
+  "flyer": "https://oda.com/no/products/38095-prior-frossen-hel-kalkun/"
+ },
+ {
+  "name": "Frossen Hel Kalkun ca. 6 kg",
+  "cat": "Frysevarer",
+  "price": 834.0,
+  "old": 970.5,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/5864efbb-8695-4af7-95aa-65bf5bbbc28e.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x2fff966b8954e2fa7b76c217446db023e30fe1f4",
+  "flyer": "https://oda.com/no/products/16732-stange-frossen-hel-kalkun/"
+ },
+ {
+  "name": "Pommes Frites 1,2kg First Price",
+  "cat": "Frysevarer",
+  "price": 43.9,
+  "old": 49.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7035620004537/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/middag/potetretter/pommes-frites/pommes-frites-7035620004537"
  },
  {
   "name": "Nidar Favoritter Smash 200g",
@@ -258,5 +378,105 @@
   "store": "Meny",
   "img": "https://bilder.ngdata.no/4001724039020/meny/large.jpg",
   "flyer": "https://meny.no/Varer/middag/pizzaretter/pizza/ristorante-pizza-4001724039020"
+ },
+ {
+  "name": "Fløtemysost 500g Tine",
+  "cat": "Pålegg",
+  "price": 69.9,
+  "old": 76.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7038010028434/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/ost/brunost/flotemysost-7038010028434"
+ },
+ {
+  "name": "Fløtemysost skivet 130g Tine",
+  "cat": "Pålegg",
+  "price": 27.9,
+  "old": 29.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7038010029646/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/ost/brunost/flotemysost-7038010029646"
+ },
+ {
+  "name": "Go' & Magrere ovnsbakt leverpostei 180 g",
+  "cat": "Pålegg",
+  "price": 25.5,
+  "old": 26.9,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/33b1e8cf-0fde-4ee9-a0aa-35cc59423207.jpg?fit=bounds&format=auto&optimize=medium&width=1000&s=0x8397cefee2edc5648607c0e09480e8b78305af1b",
+  "flyer": "https://oda.com/no/products/2599-gilde-go-magrere-ovnsbakt-leverpostei/"
+ },
+ {
+  "name": "Gräddost 380g Tine",
+  "cat": "Pålegg",
+  "price": 62.9,
+  "old": 69.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7038010017865/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/ost/gulost/graddost-7038010017865"
+ },
+ {
+  "name": "Leverpostei Ovnsbakt Original 190g Gilde",
+  "cat": "Pålegg",
+  "price": 25.9,
+  "old": 28.9,
+  "unit": "stk",
+  "store": "SPAR",
+  "img": "https://bilder.ngdata.no/7037203626563/kmh/large.jpg",
+  "flyer": "https://spar.no/nettbutikk/varer/palegg-og-frokost/postei-og-pate/leverpostei/leverpostei-7037203626563"
+ },
+ {
+  "name": "Strandaskinke 135g Stranda",
+  "cat": "Pålegg",
+  "price": 62.93,
+  "old": 89.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7058040617309/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/frokost-palegg/spekemat/spekeskinker/spekeskinke/strandaskinke-7058040617309"
+ },
+ {
+  "name": "Strandaskinke Renskåret 120g",
+  "cat": "Pålegg",
+  "price": 69.93,
+  "old": 99.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7058040612700/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/frokost-palegg/spekemat/spekeskinker/spekeskinke/strandaskinke-7058040612700"
+ },
+ {
+  "name": "Micropopcorn Saltet 300g Eldorado",
+  "cat": "Snacks",
+  "price": 19.9,
+  "old": 23.9,
+  "unit": "stk",
+  "store": "Joker",
+  "img": "https://bilder.ngdata.no/7035620041389/kmh/large.jpg",
+  "flyer": "https://joker.no/nettbutikk/varer/snacks-godteri/popcorn/micropopcorn-7035620041389"
+ },
+ {
+  "name": "Micropopcorn med Smør 3pk, 300 g",
+  "cat": "Snacks",
+  "price": 21.5,
+  "old": 23.4,
+  "unit": "stk",
+  "store": "Oda",
+  "img": "https://images.oda.com/local_products/049f30af-85b2-453b-9df7-a4e840cf1d6b.jpg?fit=bounds&format=auto&optimize=medium&width=716&s=0x5ab5ffabfdef3c5b26c23d578ae5b0479a47e088",
+  "flyer": "https://oda.com/no/products/29473-r-micropopcorn-med-smor-3pk/"
+ },
+ {
+  "name": "TORTILLACHIPS SALT 300 g First price",
+  "cat": "Snacks",
+  "price": 14.9,
+  "old": 21.9,
+  "unit": "stk",
+  "store": "Bunnpris",
+  "img": "https://nettbutikk.bunnpris.no/itemImages/7311041085851_0_f.png",
+  "flyer": "https://nettbutikk.bunnpris.no/itemdetail.aspx?itemno=7311041085851&itemgrpno=&grpnm=&deptno="
  }
 ]
