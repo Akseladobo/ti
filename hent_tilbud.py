@@ -17,7 +17,11 @@ SOK = {
     "Pizza": ["pizza", "grandiosa", "ristorante"],
     "Brus": ["coca-cola", "pepsi", "fanta", "sprite", "farris"],
     "Godteri": ["smash", "sjokolade", "lakris", "haribo", "superkeff"],
-}
+    "Fisk": ["laks", "torsk", "reker", "fiskepinner", "makrell"],
+    "Pålegg": ["ost", "skinke", "leverpostei", "kaviar", "salami"],
+    "Brød": ["brød", "rundstykker", "loff", "knekkebrød"],
+    "Snacks": ["potetgull", "nøtter", "popcorn", "tortillachips"],
+    "Frysevarer": ["iskrem", "pommes frites", "frosne grønnsaker", "frossen"],}
 
 def hent(key, path, **params):
     url = BASE + path + "?" + urllib.parse.urlencode(params)
